@@ -21,6 +21,7 @@
     }
   ],
   "rewrites": [
+    { "source": "/ps-visit-relay", "destination": "https://vmmdskviwqddgalccoyc.supabase.co/functions/v1/visit" },
     {
       "source": "/vault",
       "destination": "/api/vault"
